@@ -1,1 +1,120 @@
 Welcome to the FormlessRealm wiki!
+Welcome to the angilis wiki!
+
+[陈想非的个人网站](http://chenxf.me/)
+
+[github个人网站编辑](https://github.com/angilis/angilis.github.io)
+
+
+大众传媒
+[美国媒体](http://ustvfree.com/)
+
+社交媒体
+
+[Twitter]()
+[Facebook]()
+[新浪微博]()
+
+论坛
+[Reddit](https://www.reddit.com/)
+
+问答网站
+[知乎](https://www.zhihu.com/)
+[Quora]()
+
+图片网站
+[Unsplash](https://unsplash.com/)
+[coolbackgrounds](https://coolbackgrounds.io/)
+
+点评网站
+[豆瓣]()
+
+图片网站
+
+[Tumblr]()
+[Instagram]()
+
+音频网站
+
+[喜马拉雅]()
+
+[Lang-8](http://lang-8.com/)
+
+视频网站
+
+[Youtube]()
+
+百科网站
+
+[维基百科](https://www.wikipedia.org/)
+[中文维基](https://zh.wikipedia.org/wiki/Wikipedia:首页)
+[Wikipedia](https://en.wikipedia.org/wiki/Main_Page/)
+[ウィキペディアへようこそ](https://ja.wikipedia.org/wiki/メインページ)
+
+[传送门](http://chuansong.me/)
+[爱微帮](http://www.aiweibang.com/)
+[瞅啥](http://www.gzhshoulu.wang/)
+
+[咪蒙](http://chuansong.me/account/mimeng7)
+[三表龙门阵](http://chuansong.me/account/sanbiao1984)
+[六神磊磊读金庸](http://top.aiweibang.com/article/LMO3NcOhw6c~)
+
+[老道消息](http://chuansong.me/account/laodaoxx)
+[老蛮评说](http://top.aiweibang.com/user/KcO8OMOiw63Cu8Oi)
+
+[魔宙](http://top.aiweibang.com/user/KMO8OMOnw6bCtQ~~)
+[魔宙](http://chuansong.me/account/mzmojo)
+
+[张佳玮](https://www.zhihu.com/people/zhang-jia-wei/activities)
+[阎红](http://dajia.qq.com/author_personal.htm#!/301)
+[]()
+
+新闻网站
+[美国之音中文网](https://www.youtube.com/channel/UCt5zpwa264A0B-gaYtv1IpA)
+
+新闻直播
+半岛[Al Jazeera English | Live](https://www.youtube.com/watch?v=Qmu26hkNhrA)
+天空[Sky News - Live]（https://www.youtube.com/watch?v=XOacA3RYrXk）
+ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
+全日新闻网[JapaNews24](https://www.youtube.com/watch?v=Fu2etwHzcvw)
+中国环球电视网[CGTN Live](https://www.youtube.com/watch?v=nUmJQl_EfsE)
+
+
+非新闻直播
+秋叶原直播[Cerevo live camera]（https://www.youtube.com/watch?v=x5gh2fWOGrs）
+涉谷直播[公園通り渋谷](https://www.youtube.com/channel/UC1LK8PM_k4Fak8v4PBtcQIQ)
+
+[跟动漫学新标日词汇]（https://www.youtube.com/channel/UCik2q86SdcnU3TDIPLkxRlg/feed）
+[明王道日语](https://space.bilibili.com/6231285/#/)
+
+中国生活
+[serpentza](https://www.youtube.com/user/serpentza)
+[laowhy86](https://www.youtube.com/user/laowhy86)
+
+中国美食
+[The Food Ranger](https://www.youtube.com/channel/UCiAq_SU0ED1C6vWFMnw8Ekg)
+
+跨文化交流[Hithere街访](https://www.youtube.com/channel/UCmLHM22YeLJjVg_0K8cAdFA)
+
+日本美食
+日本生活 
+马来华人男和日本女[Ryuuu TV](https://www.youtube.com/channel/UCCZS6YMggfiRV_U7NuiNNsg)百万级
+[Yuuuma TV](https://www.youtube.com/channel/UCESmkqVGJb5CieOnSK3AXRA)40万
+台湾人在日本[MaoMao TV](https://www.youtube.com/channel/UCflli65jykYa6D0AU8JSuGA)50万+
+加日混血小姑娘[Life Where I'm From](https://www.youtube.com/channel/UCqwxJts-6yF33rupyF_DCsA)50万+
+[Abroad in Japan](https://www.youtube.com/channel/UCHL9bfHTxCMi-7vfxQ-AYtg)
+
+日韩生活
+[kimdao](https://www.youtube.com/user/kimdao)
+
+欧美生活
+童趣家庭类
+[Ryan ToysReview](https://www.youtube.com/channel/UChGJGhZ9SOOHvBB0Y4DOO_w)千万级
+[That YouTub3 Family](https://www.youtube.com/channel/UCbZgDzTkBQMkPWYBFESJ3sQ)百万级
+[Action Movie Kid](https://www.youtube.com/user/theActionMovieKid)百万级
+[千桃愛士番組](https://www.youtube.com/user/oyabakatousan) 二百万级
+[Kids Of Ninja](https://www.youtube.com/user/KidsOfNinja)
+
+[Claire and the Crosbys](https://www.youtube.com/channel/UCfrREf-q6PbTxNgsB5XAp6A)
+
+[陳破空縱論天下](https://www.youtube.com/channel/UCwb7avxK-L5vPjMC1ZIGayw)10万
