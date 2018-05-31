@@ -1,7 +1,7 @@
 ## 正藏
 
 * 内圣部
-    * [修身](https://github.com/angilis/angilis/wiki/修身)
+    * [修身](https://github.com/angilis/FormlessRealm/wiki/修身)
         * [端装](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [悦色](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [和颜](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
@@ -22,14 +22,14 @@
         * [具现](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
     * [安人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * 中观部
-    * [格物](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [格物](https://github.com/angilis/FormlessRealm/wiki/格物)
     * [致知](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## 集藏
 
 * [叙事部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [虚构](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-        * [小说](https://github.com/angilis/angilis/wiki/小说)
+        * [小说](https://github.com/angilis/FormlessRealm/wiki/小说)
         * [漫画](https://github.com/onevcat/Kingfisher/wiki/)
         * [动画](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
         * [电影](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
@@ -51,9 +51,9 @@
 
 ## 别藏
 * [特辑部](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [新传考研读书课书单](https://github.com/angilis/angilis/wiki/新传考研读书课书单)
-    * [新传考研书单](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-    * [外语学习资源](https://github.com/angilis/angilis/wiki/外语学习资源)
+    * [新传考研读书课书单](https://github.com/angilis/FormlessRealm/wiki/新传考研读书课书单)
+    * [新传考研书单](https://github.com/onevcat/FormlessRealm/wiki/新传考研书单)
+    * [外语学习资源](https://github.com/FormlessRealm/angilis/wiki/外语学习资源)
 
 作者：chenxf
 链接：
