@@ -4,7 +4,7 @@ Welcome to the angilis wiki!
 [陈想非的个人网站](http://chenxf.me/)
 
 [github个人网站编辑](https://github.com/angilis/angilis.github.io)
-
+[科研工具教程](https://blog.csdn.net/chichuhe/article/details/78926373)
 
 大众传媒
 [美国媒体](http://ustvfree.com/)
