@@ -34,7 +34,7 @@
         * [动画](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [电影](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [剧集](https://github.com/angilis/FormlessRealm/wiki/漫画)
-        * [游戏](https://github.com/angilis/FormlessRealm/wiki/漫画)
+        * [游戏](https://github.com/angilis/FormlessRealm/wiki/游戏)
     * [非虚构](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [特稿](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [记录](https://github.com/angilis/FormlessRealm/wiki/漫画)
