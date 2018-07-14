@@ -10,10 +10,14 @@ Welcome to the angilis wiki!
 [现代传播]
 
 [github个人网站编辑](https://github.com/angilis/angilis.github.io)
+[科研分析 谷歌ngrams](https://books.google.com/ngrams)
 
 [科研工具教程](https://blog.csdn.net/chichuhe/article/details/78926373)
+
 [词频分析 图悦](http://www.picdata.cn/)
+
 [集微库](http://www.gooseeker.com/land/weibo.html)
+
 [知微数据](http://www.weiboreach.com/)
 
 大众传媒
