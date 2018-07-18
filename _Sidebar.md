@@ -54,6 +54,7 @@
     * [新传考研读书课书单](https://github.com/angilis/FormlessRealm/wiki/新传考研读书课书单)
     * [新传考研书单](https://github.com/onevcat/FormlessRealm/wiki/新传考研书单)
     * [外语学习资源](https://github.com/FormlessRealm/angilis/wiki/外语学习资源)
+* *[新闻与传播学研究]（）
 
 作者：chenxf
 链接：
