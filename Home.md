@@ -77,6 +77,9 @@ Welcome to the angilis wiki!
 [阎红](http://dajia.qq.com/author_personal.htm#!/301)
 []()
 
+语言网站
+[多邻国](https://www.duolingo.com/)
+
 新闻网站
 [美国之音中文网](https://www.youtube.com/channel/UCt5zpwa264A0B-gaYtv1IpA)
 
