@@ -129,3 +129,5 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 [Claire and the Crosbys](https://www.youtube.com/channel/UCfrREf-q6PbTxNgsB5XAp6A)
 
 [陳破空縱論天下](https://www.youtube.com/channel/UCwb7avxK-L5vPjMC1ZIGayw)10万
+
+[海兔](http://www.haitum.com)
