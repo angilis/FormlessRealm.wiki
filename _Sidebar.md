@@ -55,6 +55,7 @@
     * [新传考研书单](https://github.com/onevcat/FormlessRealm/wiki/新传考研书单)
     * [外语学习资源](https://github.com/FormlessRealm/angilis/wiki/外语学习资源)
     * [新闻与传播学研究](https://github.com/angilis/FormlessRealm/wiki/新闻与传播学研究)
+    * [儿童英语教学](https://github.com/angilis/FormlessRealm/wiki/儿童英语教学)
 
 作者：chenxf
 链接：
