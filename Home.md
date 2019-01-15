@@ -3,6 +3,7 @@ Welcome to the angilis wiki!
 
 [陈想非的个人网站](http://chenxf.me/)
 
+[科学上网](https://github.com/Alvin9999/new-pac/wiki)
 
 大众传媒
 [美国媒体](http://ustvfree.com/)
