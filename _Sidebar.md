@@ -53,6 +53,7 @@
 * [特辑部](https://github.com/angilis/FormlessRealm/wiki/漫画)
     * [新传考研读书课书单](https://github.com/angilis/FormlessRealm/wiki/新传考研读书课书单)
     * [新传考研书单](https://github.com/onevcat/FormlessRealm/wiki/新传考研书单)
+    * [新传前沿热点](https://github.com/onevcat/FormlessRealm/wiki/新传前沿热点)
     * [外语学习资源](https://github.com/FormlessRealm/angilis/wiki/外语学习资源)
     * [新闻与传播学研究](https://github.com/angilis/FormlessRealm/wiki/新闻与传播学研究)
     * [儿童英语教学](https://github.com/angilis/FormlessRealm/wiki/儿童英语教学)
