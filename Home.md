@@ -132,3 +132,6 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 [陳破空縱論天下](https://www.youtube.com/channel/UCwb7avxK-L5vPjMC1ZIGayw)10万
 
 [海兔](http://www.haitum.com)
+
+
+[少数派](https://sspai.com/)
