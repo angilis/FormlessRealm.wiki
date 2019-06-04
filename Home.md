@@ -5,6 +5,8 @@ Welcome to the angilis wiki!
 
 [科学上网](https://github.com/Alvin9999/new-pac/wiki)
 
+[英语写作](http://www.netspeak.org/)
+
 大众传媒
 [美国媒体](http://ustvfree.com/)
 [东森新闻](https://www.youtube.com/user/newsebc)
