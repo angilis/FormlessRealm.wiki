@@ -100,6 +100,7 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 
 [跟动漫学新标日词汇]（https://www.youtube.com/channel/UCik2q86SdcnU3TDIPLkxRlg/feed）
 [明王道日语](https://space.bilibili.com/6231285/#/)
+[Tae学日语](http://www.guidetojapanese.org/)
 
 中国生活
 [serpentza](https://www.youtube.com/user/serpentza)
