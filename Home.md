@@ -5,6 +5,8 @@ Welcome to the angilis wiki!
 
 [科学上网](https://github.com/Alvin9999/new-pac/wiki)
 
+[git教程](https://git-scm.com/book/zh/v2)
+
 [英语写作](http://www.netspeak.org/)
 
 大众传媒
