@@ -7,6 +7,8 @@ Welcome to the angilis wiki!
 
 [git教程](https://git-scm.com/book/zh/v2)
 
+[anki日语资料](https://ankiweb.net/shared/info/3918629684)
+
 [英语写作](http://www.netspeak.org/)
 
 大众传媒
