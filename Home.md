@@ -110,7 +110,9 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 中国生活
 [serpentza](https://www.youtube.com/user/serpentza)
 [laowhy86](https://www.youtube.com/user/laowhy86)
-
+[advchina](https://www.youtube.com/watch?v=iYadJ-LzqWw)
+[Fulinfang拂菻坊](https://www.youtube.com/channel/UCpPQO_EIa96Ts8O3MflskjQ)
+[maimai酱 越南姑娘](https://www.youtube.com/channel/UCAGxR13djha4JkWaUR827mw)
 中国美食
 [The Food Ranger](https://www.youtube.com/channel/UCiAq_SU0ED1C6vWFMnw8Ekg)
 
