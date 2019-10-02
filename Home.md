@@ -4,6 +4,7 @@ Welcome to the angilis wiki!
 [陈想非的个人网站](http://chenxf.me/)
 
 [科学上网](https://github.com/Alvin9999/new-pac/wiki)
+[project v](https://www.v2ray.com/awesome/tools.html)
 
 [git教程](https://git-scm.com/book/zh/v2)
 
