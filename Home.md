@@ -5,7 +5,7 @@ Welcome to the angilis wiki!
 
 [科学上网](https://github.com/Alvin9999/new-pac/wiki)
 [project v](https://www.v2ray.com/awesome/tools.html)
-
+[语音输入speechnotes](https://speechnotes.co/zh/)
 [git教程](https://git-scm.com/book/zh/v2)
 
 [anki日语资料](https://ankiweb.net/shared/info/3918629684)
