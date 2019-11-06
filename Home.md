@@ -149,3 +149,5 @@ ABC[Watch ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)
 
 
 [少数派](https://sspai.com/)
+
+[艾薇基地](http://hjd.xox2048.net/2048/thread.php?fid-3.html)
