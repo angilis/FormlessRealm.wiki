@@ -12,6 +12,16 @@ Welcome to the angilis wiki!
 
 [英语写作](http://www.netspeak.org/)
 
+日本街景 [GlimpseJapan](https://www.youtube.com/channel/UCiWxD5j7FlNqk1W7hHxFc_A)  [NIPPON WANDERING TV ](https://www.youtube.com/channel/UCIDTgYVs-rEHx-fE4qSPZhQ)  [Rambalac](https://www.youtube.com/user/Rambalac ) [satobo3104 ](https://www.youtube.com/user/satobo3104/videos ) [チワワのミリ しつけ日記](https://www.youtube.com/channel/UCPMEA88BIk9JNvOym4B_JDA/playlists )（兵库芦屋）
+
+日本校探 [wakatte.tv](https://www.youtube.com/channel/UCbOAbbOpTdRR2IglyBmpZng )
+
+日本旅行 [スーツ 旅行 / Suit Travel ](https://www.youtube.com/channel/UCuDdJRJ6qR-wGILbpq-FXCw )  [ゴールデンレトリバー ](https://www.youtube.com/channel/UC9PDC4xeAqgoq1mEoS53Pig )
+
+日本美食 [ぶらぶらBurabura](https://www.youtube.com/channel/UCSdZabnxsh6_L6st6bTRlew ) [Mr.京都アッキー ](https://www.youtube.com/channel/UCWk6N-PJf4O481tRq8cHYCA )
+
+寰球街景 [J Utah](https://www.youtube.com/channel/UCBcVQr-07MH-p9e2kRTdB3A )
+
 大众传媒
 [美国媒体](http://ustvfree.com/)
 [东森新闻](https://www.youtube.com/user/newsebc)
@@ -70,6 +80,10 @@ Welcome to the angilis wiki!
 [中文维基](https://zh.wikipedia.org/wiki/Wikipedia:首页)
 [Wikipedia](https://en.wikipedia.org/wiki/Main_Page/)
 [ウィキペディアへようこそ](https://ja.wikipedia.org/wiki/メインページ)
+
+下载网站
+
+[sukebei](https://sukebei.nyaa.si/ )
 
 [传送门](http://chuansong.me/)
 [爱微帮](http://www.aiweibang.com/)
