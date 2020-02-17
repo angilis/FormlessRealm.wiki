@@ -43,10 +43,19 @@ Welcome to the angilis wiki!
 寰球街景 [J Utah](https://www.youtube.com/channel/UCBcVQr-07MH-p9e2kRTdB3A )
 
 大众传媒
-[美国媒体](http://ustvfree.com/)
-[东森新闻](https://www.youtube.com/user/newsebc)
-[台湾1001故事](https://www.youtube.com/user/ettvtaiwan1001)
-[台湾启示录](https://www.youtube.com/user/ettvapocalypse)
+
+[美国媒体](http://ustvfree.com/)   [CNN](https://ustvgo.tv/cnn-live-streaming-free/ )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://ustvgo.tv/fox-hd-live-streaming/ )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+
+[半岛电视台 Al Jazeera English](https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg)    [今日俄罗斯 RT](https://www.youtube.com/channel/UCpwvZwUam-URkxB7g4USKpg )    [中国环球电视网 CGTN](https://www.youtube.com/watch?v=nUmJQl_EfsE)    [Sky News - Live](https://www.youtube.com/watch?v=XOacA3RYrXk)    [ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)   
+
+[ANNnewsCH](https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ)   
+
+[俄罗斯24 Россия 24 ](https://www.youtube.com/channel/UC_IEcnNeHc_bwd92Ber-lew )
+
+[香港无线新闻台](http://news.tvb.com/live/inews )    [台湾东森新闻](https://www.youtube.com/user/newsebc)    [台湾TVBS ](https://www.youtube.com/channel/UC5nwNW4KdC0SzrhF9BXEYOQ )    [三立新闻](https://www.youtube.com/channel/UC2TuODJhC03pLgd6MpWP0iw )
+
+[台湾1001故事](https://www.youtube.com/user/ettvtaiwan1001)    [台湾启示录](https://www.youtube.com/user/ettvapocalypse)
+
 社交媒体
 
 [politico](https://www.politico.com/)
