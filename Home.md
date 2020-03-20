@@ -44,7 +44,7 @@ Welcome to the angilis wiki!
 
 大众传媒
 
-[美国媒体](http://ustvfree.com/)   [CNN](https://ustvgo.tv/cnn-live-streaming-free/ )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+[美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
 
 [半岛电视台 Al Jazeera English](https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg)    [今日俄罗斯 RT](https://www.youtube.com/channel/UCpwvZwUam-URkxB7g4USKpg )    [中国环球电视网 CGTN](https://www.youtube.com/watch?v=nUmJQl_EfsE)    [Sky News - Live](https://www.youtube.com/watch?v=XOacA3RYrXk)    [ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)   
 
