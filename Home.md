@@ -44,33 +44,32 @@ Welcome to the angilis wiki!
 
 大众传媒
 
-[美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+* 美国电视  [美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+* 美国报刊  [the atlantic](https://www.theatlantic.com/)
+* 俄罗斯电视  [今日俄罗斯 RT](https://www.youtube.com/channel/UCpwvZwUam-URkxB7g4USKpg )  [俄罗斯24 Россия 24 ](https://www.youtube.com/channel/UC_IEcnNeHc_bwd92Ber-lew )
+* 俄罗斯报刊  ria.ru[РИА Новости](https://ria.ru/)  gazeta.ru [Норд-Ост - Газета.Ru]( https://www.gazeta.ru/)   塔斯社 [ИТАР-ТАСС](https://tass.ru/)    [sputniknews](https://sputniknews.com/ )
+* 伊斯兰电视 [半岛电视台 Al Jazeera English](https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg)    
 
-[半岛电视台 Al Jazeera English](https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg)    [今日俄罗斯 RT](https://www.youtube.com/channel/UCpwvZwUam-URkxB7g4USKpg )    [中国环球电视网 CGTN](https://www.youtube.com/watch?v=nUmJQl_EfsE)    [Sky News - Live](https://www.youtube.com/watch?v=XOacA3RYrXk)    [ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)   
+* 日本电视 [ANNnewsCH](https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ)   
 
-[ANNnewsCH](https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ)   
+* 香港  [香港无线新闻台](http://news.tvb.com/live/inews )   
 
-[俄罗斯24 Россия 24 ](https://www.youtube.com/channel/UC_IEcnNeHc_bwd92Ber-lew )
+* 台湾   [台湾东森新闻](https://www.youtube.com/user/newsebc)    [台湾TVBS ](https://www.youtube.com/channel/UC5nwNW4KdC0SzrhF9BXEYOQ )    [三立新闻](https://www.youtube.com/channel/UC2TuODJhC03pLgd6MpWP0iw )  [台湾1001故事](https://www.youtube.com/user/ettvtaiwan1001)    [台湾启示录](https://www.youtube.com/user/ettvapocalypse)
 
-[香港无线新闻台](http://news.tvb.com/live/inews )    [台湾东森新闻](https://www.youtube.com/user/newsebc)    [台湾TVBS ](https://www.youtube.com/channel/UC5nwNW4KdC0SzrhF9BXEYOQ )    [三立新闻](https://www.youtube.com/channel/UC2TuODJhC03pLgd6MpWP0iw )
+*  [中国环球电视网 CGTN](https://www.youtube.com/watch?v=nUmJQl_EfsE)    [Sky News - Live](https://www.youtube.com/watch?v=XOacA3RYrXk)    [ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)   
 
-[台湾1001故事](https://www.youtube.com/user/ettvtaiwan1001)    [台湾启示录](https://www.youtube.com/user/ettvapocalypse)
-
-* 俄罗斯媒体  
-
-ria.ru[РИА Новости](https://ria.ru/)  gazeta.ru [Норд-Ост - Газета.Ru]( https://www.gazeta.ru/)   塔斯社 [ИТАР-ТАСС](https://tass.ru/)    [sputniknews](https://sputniknews.com/ )
-
-
-
-
+  
 
 专业媒体
 
-[端传媒](https://theinitium.com/ )  [澎湃](https://theinitium.com/ )  [财新](https://theinitium.com/ )  [端传媒](https://theinitium.com/ )  [端传媒](https://theinitium.com/ )
+* 中文媒体 [端传媒](https://theinitium.com/ )  [澎湃](https://theinitium.com/ )  [财新](https://theinitium.com/ )  [端传媒](https://theinitium.com/ )  [端传媒](https://theinitium.com/ )
+
+资源下载
+
+* 英文电子书 [epdf](https://epdf.pub/)
+* 中文电子书 [epubw](https://epubw.com/ )
 
 
-
-[the atlantic](https://www.theatlantic.com/)
 
 社交媒体
 
