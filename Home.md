@@ -12,42 +12,91 @@ Welcome to the angilis wiki!
 
 [英语写作](http://www.netspeak.org/)
 
+* 美国宜居评分网站
+  * [niche](https://www.niche.com/?ref=places-to-live )
+  * [best place](https://www.bestplaces.net/ )
+  * [crimemapping](https://www.crimemapping.com/ )
+  * [scout](https://www.neighborhoodscout.com/nc/crime )
+
 * 日本房源全面检索  
-[lifull homes](https://www.homes.co.jp/mansion/chuko/osaka/list/)
+  [lifull homes](https://www.homes.co.jp/mansion/chuko/osaka/list/)
+
 * 日本房产系统评价  
-[大众点评类：マンションノート](https://www.mansion-note.com/)   
-[专业评论类：マンションレビュー](https://www.mansion-review.jp/)  
-[专业打分类：マンションマーケット](https://mansion-market.com/mansions)  
+  [大众点评类：マンションノート](https://www.mansion-note.com/)   
+  [专业评论类：マンションレビュー](https://www.mansion-review.jp/)  
+  [专业打分类：マンションマーケット](https://mansion-market.com/mansions)  
+
 * 日本房产系统评价  
-[阪神间房产](https://www.all-mansion.com/)  
-[兵库西宫房产](https://living-square.apamap.jp/)   
-[京都房产](https://chintai.house-q.co.jp/)  
-[1](https://chintai.door.ac/)   [2](www.pitat.com)
+  [阪神间房产](https://www.all-mansion.com/)  
+  [兵库西宫房产](https://living-square.apamap.jp/)   
+  [京都房产](https://chintai.house-q.co.jp/)  
+  [1](https://chintai.door.ac/)   [2](www.pitat.com)
+
 * 日本地区杂谈
-[爆サイ](https://bakusai.com/areatop/acode=7/)
+  [爆サイ](https://bakusai.com/areatop/acode=7/)
+
 * 日本街景 
-[GlimpseJapan](https://www.youtube.com/channel/UCiWxD5j7FlNqk1W7hHxFc_A)  
-[NIPPON WANDERING TV ](https://www.youtube.com/channel/UCIDTgYVs-rEHx-fE4qSPZhQ)  
-[Rambalac](https://www.youtube.com/user/Rambalac ) 
-[satobo3104 ](https://www.youtube.com/user/satobo3104/videos ) 
-[チワワのミリ しつけ日記](https://www.youtube.com/channel/UCPMEA88BIk9JNvOym4B_JDA/playlists )（兵库芦屋）
+  [GlimpseJapan](https://www.youtube.com/channel/UCiWxD5j7FlNqk1W7hHxFc_A)  
+  [NIPPON WANDERING TV ](https://www.youtube.com/channel/UCIDTgYVs-rEHx-fE4qSPZhQ)  
+  [Rambalac](https://www.youtube.com/user/Rambalac ) 
+  [satobo3104 ](https://www.youtube.com/user/satobo3104/videos ) 
+  [チワワのミリ しつけ日記](https://www.youtube.com/channel/UCPMEA88BIk9JNvOym4B_JDA/playlists )（兵库芦屋）
+
+   [Anna Film Production](https://www.youtube.com/channel/UCMU5wgePzH9rL5shQLp-C_g )
+
 * 日本校探 
-[wakatte.tv](https://www.youtube.com/channel/UCbOAbbOpTdRR2IglyBmpZng )
+  [wakatte.tv](https://www.youtube.com/channel/UCbOAbbOpTdRR2IglyBmpZng )
+
 * 日本旅行 
-[スーツ 旅行 / Suit Travel ](https://www.youtube.com/channel/UCuDdJRJ6qR-wGILbpq-FXCw )  
-[ゴールデンレトリバー ](https://www.youtube.com/channel/UC9PDC4xeAqgoq1mEoS53Pig )
+  [スーツ 旅行 / Suit Travel ](https://www.youtube.com/channel/UCuDdJRJ6qR-wGILbpq-FXCw )  
+  [ゴールデンレトリバー ](https://www.youtube.com/channel/UC9PDC4xeAqgoq1mEoS53Pig )
+
 * 日本美食 
-[ぶらぶらBurabura](https://www.youtube.com/channel/UCSdZabnxsh6_L6st6bTRlew ) 
-[Mr.京都アッキー ](https://www.youtube.com/channel/UCWk6N-PJf4O481tRq8cHYCA )
+  [ぶらぶらBurabura](https://www.youtube.com/channel/UCSdZabnxsh6_L6st6bTRlew ) 
+  [Mr.京都アッキー ](https://www.youtube.com/channel/UCWk6N-PJf4O481tRq8cHYCA )
 
 寰球街景 [J Utah](https://www.youtube.com/channel/UCBcVQr-07MH-p9e2kRTdB3A )
 
 大众传媒
 
-* 美国电视  [美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
-* 美国报刊  [the atlantic](https://www.theatlantic.com/)
+* 美国新闻电视  [美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+
+* 美国新闻报刊  [the atlantic](https://www.theatlantic.com/)  [经济学人]()
+
+* 美国观点
+
+* [纽约时报评论版](https://www.nytimes.com/section/opinion) [Paul Krugman](https://www.nytimes.com/column/paul-krugman)   [Thomas L. Friedman](https://www.nytimes.com/column/thomas-l-friedman)   []()   []() 
+
+* [华盛顿邮报评论版](https://www.washingtonpost.com/opinions)   []()   []()   []() 
+
+* [洛杉矶时报评论版](https://www.latimes.com/opinion)   []()   []()   []() 
+
+* [华尔街日报评论版](https://www.wsj.com/news/opinion)  []()    []() [Peggy Noonan](https://www.wsj.com/news/author/peggy-noonan) [Jason Gay](https://www.wsj.com/news/author/jason-gay)
+
+* [纽约邮报评论版 ](https://nypost.com/opinion/)  []()   []()   []() 
+
+* [纽约每日新闻评论版](https://www.nydailynews.com/opinion/#nt=tertiarynavbar)
+
+* [芝加哥论坛报评论版](https://www.chicagotribune.com/opinion/)
+
+* [今日美国评论版]() 
+
+* [时代周刊评论版]() 
+
+* [纽约客评论版]() 
+
+* [大西洋周刊评论版]() 
+
+*  []() 
+
+*  []() 
+
+*  []() 
+
 * 俄罗斯电视  [今日俄罗斯 RT](https://www.youtube.com/channel/UCpwvZwUam-URkxB7g4USKpg )  [俄罗斯24 Россия 24 ](https://www.youtube.com/channel/UC_IEcnNeHc_bwd92Ber-lew )
+
 * 俄罗斯报刊  ria.ru[РИА Новости](https://ria.ru/)  gazeta.ru [Норд-Ост - Газета.Ru]( https://www.gazeta.ru/)   塔斯社 [ИТАР-ТАСС](https://tass.ru/)    [sputniknews](https://sputniknews.com/ )
+
 * 伊斯兰电视 [半岛电视台 Al Jazeera English](https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg)    
 
 * 日本电视 [ANNnewsCH](https://www.youtube.com/channel/UCGCZAYq5Xxojl_tSXcVJhiQ)   
@@ -68,8 +117,7 @@ Welcome to the angilis wiki!
 
 * 英文电子书 [epdf](https://epdf.pub/)
 * 中文电子书 [epubw](https://epubw.com/ )
-
-
+* [台湾国立中央大学电子材料](http://ebooks.lib.ntu.edu.tw/Home/ListBooks )
 
 社交媒体
 
