@@ -10,6 +10,10 @@ Welcome to the angilis wiki!
 
 [anki日语资料](https://ankiweb.net/shared/info/3918629684)
 
+[书评网站goodreads](https://www.goodreads.com/)
+
+[网盘资源搜索ujuji](http://hao.ujuji.com/#/)
+
 [英语写作](http://www.netspeak.org/)
 
 * 美国宜居评分网站
@@ -57,23 +61,25 @@ Welcome to the angilis wiki!
 
 寰球街景 [J Utah](https://www.youtube.com/channel/UCBcVQr-07MH-p9e2kRTdB3A )
 
+视频分享  [*Periscope*]([Periscope](https://twitter.com/pscptv))
+
 大众传媒
 
-* 美国新闻电视  [美国媒体](http://ustvfree.com/)   [CNN美国](http://www.freeintertv.com/view/id-200 )  [CNN国际](https://go.cnn.com/?stream=cnni )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
+* 美国新闻电视  [CNN国际](https://ustvgo.tv/cnn-live-streaming-free/ )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
 
 * 美国新闻报刊  [the atlantic](https://www.theatlantic.com/)  [经济学人]()
 
 * 美国观点
 
-* [纽约时报评论版](https://www.nytimes.com/section/opinion) [Paul Krugman](https://www.nytimes.com/column/paul-krugman)   [Thomas L. Friedman](https://www.nytimes.com/column/thomas-l-friedman)   []()   []() 
+* [纽约时报评论版](https://www.nytimes.com/section/opinion)  [纽时中文网](https://cn.nytimes.com/) [Paul Krugman](https://www.nytimes.com/column/paul-krugman)   [Thomas L. Friedman](https://www.nytimes.com/column/thomas-l-friedman)   []()   []() 
 
-* [华盛顿邮报评论版](https://www.washingtonpost.com/opinions)   []()   []()   []() 
+* [华盛顿邮报评论版](https://www.washingtonpost.com/opinions)     []()   []() 
 
 * [洛杉矶时报评论版](https://www.latimes.com/opinion)   []()   []()   []() 
 
 * [华尔街日报评论版](https://www.wsj.com/news/opinion)  []()    []() [Peggy Noonan](https://www.wsj.com/news/author/peggy-noonan) [Jason Gay](https://www.wsj.com/news/author/jason-gay)
 
-* [纽约邮报评论版 ](https://nypost.com/opinion/)  []()   []()   []() 
+* [纽约邮报评论版 ](https://nypost.com/opinion/)  [miranda devin](https://nypost.com/author/miranda-devine/)   []()   []() 
 
 * [纽约每日新闻评论版](https://www.nydailynews.com/opinion/#nt=tertiarynavbar)
 
@@ -115,7 +121,7 @@ Welcome to the angilis wiki!
 
 资源下载
 
-* 英文电子书 [epdf](https://epdf.pub/)
+* 英文电子书[libgen](https://libgen.is/) [epdf](https://epdf.pub/)  [wattpad](https://www.wattpad.com/)
 * 中文电子书 [epubw](https://epubw.com/ )
 * [台湾国立中央大学电子材料](http://ebooks.lib.ntu.edu.tw/Home/ListBooks )
 
