@@ -67,7 +67,7 @@ Welcome to the angilis wiki!
 
 * 美国新闻电视  [CNN国际](https://ustvgo.tv/cnn-live-streaming-free/ )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
 
-* 美国新闻报刊  [the atlantic](https://www.theatlantic.com/)  [经济学人]()
+* 美国新闻报刊  [the atlantic](https://www.theatlantic.com/)  [经济学人]()  [dailycaller](https://dailycaller.com/)
 
 * 美国观点
 
@@ -124,6 +124,24 @@ Welcome to the angilis wiki!
 * 英文电子书[libgen](https://libgen.is/) [epdf](https://epdf.pub/)  [wattpad](https://www.wattpad.com/)
 * 中文电子书 [epubw](https://epubw.com/ )
 * [台湾国立中央大学电子材料](http://ebooks.lib.ntu.edu.tw/Home/ListBooks )
+
+
+
+资源搜索
+
+[社会心理学总网站](https://www.socialpsychology.org/)
+
+总推荐：种子、暗网、区块链、抖音、telegram、数据集…… ：新生情报工具（12） - iYouPort
+https://www.iyouport.org/%e7%a7%8d%e5%ad%90%e3%80%81%e6%9a%97%e7%bd%91%e3%80%81%e5%8c%ba%e5%9d%97%e9%93%be%e3%80%81%e6%8a%96%e9%9f%b3%e3%80%81telegram%e3%80%81%e6%95%b0%e6%8d%ae%e9%9b%86-%ef%bc%9a%e6%96%b0/
+
+* [搜各种](http://torrbot.com/)
+* [搜telegram](https://tgstat.ru/en/search)
+
+* [搜脑图](https://cse.google.com/cse?cx=013991603413798772546:gj6rx9spox8#gsc.tab=0)
+* [搜tiktok](https://cse.google.com/cse?cx=011444696387487602669:aqf7d9w73om#gsc.tab=0)
+* [搜视频](https://www.peteyvid.com/)
+
+
 
 社交媒体
 
