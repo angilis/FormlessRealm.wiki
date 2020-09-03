@@ -121,7 +121,7 @@ Welcome to the angilis wiki!
 
 资源下载
 
-* 英文电子书[libgen](https://libgen.is/) [epdf](https://epdf.pub/)  [wattpad](https://www.wattpad.com/)
+* 英文电子书[libgen](https://libgen.is/) [epdf](https://epdf.pub/)  [wattpad](https://www.wattpad.com/)   [免费电子教材](https://www.lib.umn.edu/publishing/works/textbooks)   [新传类教材](https://open.umn.edu/opentextbooks/subjects/journalism-media-studies-communications)
 * 中文电子书 [epubw](https://epubw.com/ )
 * [台湾国立中央大学电子材料](http://ebooks.lib.ntu.edu.tw/Home/ListBooks )
 
