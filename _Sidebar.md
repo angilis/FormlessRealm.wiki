@@ -57,6 +57,7 @@
     * [外语学习资源](https://github.com/angilis/FormlessRealm/wiki/外语学习资源)
     * [新闻与传播学研究](https://github.com/angilis/FormlessRealm/wiki/新闻与传播学研究)
     * [儿童英语教学](https://github.com/angilis/FormlessRealm/wiki/儿童英语教学)
+    * [网络资源](https://github.com/angilis/FormlessRealm/wiki/%E7%BD%91%E7%BB%9C%E8%B5%84%E6%BA%90)
 
 作者：chenxf
 链接：
