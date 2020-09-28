@@ -10,9 +10,24 @@ Welcome to the angilis wiki!
 
 [anki日语资料](https://ankiweb.net/shared/info/3918629684)
 
-[书评网站goodreads](https://www.goodreads.com/)
 
-[网盘资源搜索ujuji](http://hao.ujuji.com/#/)
+
+免费文献资源
+
+* 图书评价[谷歌学术](https://scholar.google.com/)   [goodreads](https://www.goodreads.com/)
+
+* 图书下载 [网盘资源搜索ujuji](http://hao.ujuji.com/#/)
+* 图书下载 https://libgen.lc/
+* 论文评价[谷歌学术](https://scholar.google.com/)
+* 论文下载 [Sci-Hub: removing barriers in the way of science](https://sci-hub.st/)
+
+- [Open Access Library (OALib)](https://www.oalib.com/)
+- [Sci-Hub](https://scihub.wikicn.top/)
+- 
+
+
+
+
 
 [英语写作](http://www.netspeak.org/)
 
