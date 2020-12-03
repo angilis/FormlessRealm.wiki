@@ -1,7 +1,8 @@
 Welcome to the FormlessRealm wiki!
 Welcome to the angilis wiki!
 
-[全国传播协会](National Communication Association)
+[全国传播协会](https://www.natcom.org/)
+
 学校
 * [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)
 * [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)
