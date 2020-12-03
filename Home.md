@@ -9,6 +9,7 @@ Welcome to the angilis wiki!
 * [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)
 * [宾州州立帕克](https://secure.gradsch.psu.edu/app/gradapp/apptype/app.cfm)[简介](https://www.bellisario.psu.edu/graduate/graduate-studies-how-to-apply)
 * [纽约州立布法罗]()[简介](http://www.buffalo.edu/cas/communication/graduate/master-program/ma-admissions.html)
+* [爱荷华](https://grad.admissions.uiowa.edu/academics/communication-studies-ma-or-phd)可多灵国
 
 
 
