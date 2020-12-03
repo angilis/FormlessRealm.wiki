@@ -14,6 +14,7 @@ Welcome to the angilis wiki!
 * 爱荷华 [爱荷华](https://grad.admissions.uiowa.edu/academics/communication-studies-ma-or-phd)可多灵国
 * 俄克拉荷马 [简介](https://www.ou.edu/gaylord/graduate/application-process) 截止2.1，写作4.5 
 * 俄勒冈大学[简介](https://journalism.uoregon.edu/admissions/graduate)1.1 全额资助，写作4.0
+* [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)3.1截止
   
 
 
