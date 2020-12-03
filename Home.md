@@ -4,13 +4,17 @@ Welcome to the angilis wiki!
 [全国传播协会](https://www.natcom.org/)
 
 学校
-* [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)  [简介1](https://commarts.wisc.edu/graduate/applying/) [简介2](https://journalism.wisc.edu/admissions/graduate-admissions/)
-* [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)[简介](https://gradschool.umd.edu/artshumanities/comm)
-* [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)
+* [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)  [简介1](https://commarts.wisc.edu/graduate/applying/) [简介2](https://journalism.wisc.edu/admissions/graduate-admissions/)12.15
+* [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)[简介](https://gradschool.umd.edu/artshumanities/comm)1.8
+* [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)1.15
 * [宾州州立帕克](https://secure.gradsch.psu.edu/app/gradapp/apptype/app.cfm)[简介](https://www.bellisario.psu.edu/graduate/graduate-studies-how-to-apply)
 * [纽约州立布法罗]()[简介](http://www.buffalo.edu/cas/communication/graduate/master-program/ma-admissions.html)
-* [爱荷华](https://grad.admissions.uiowa.edu/academics/communication-studies-ma-or-phd)可多灵国
-
+* [波士顿大学][简介](https://www.bu.edu/com/admissions/graduate/apply/)可多灵国，12月15日开始
+* 加州大学戴维斯分校[简介](https://communication.ucdavis.edu/graduate/program/doctoral-program/grad-phd-apply)截止1.5
+* 爱荷华 [爱荷华](https://grad.admissions.uiowa.edu/academics/communication-studies-ma-or-phd)可多灵国
+* 俄克拉荷马 [简介](https://www.ou.edu/gaylord/graduate/application-process) 截止2.1，写作4.5 
+* 俄勒冈大学[简介](https://journalism.uoregon.edu/admissions/graduate)1.1 全额资助，写作4.0
+  
 
 
 
