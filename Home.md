@@ -6,7 +6,7 @@ Welcome to the angilis wiki!
 学校
 * [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)  [简介1](https://commarts.wisc.edu/graduate/applying/) [简介2](https://journalism.wisc.edu/admissions/graduate-admissions/)12.15
 * [宾州州立帕克](https://secure.gradsch.psu.edu/app/gradapp/apptype/app.cfm)[简介](https://www.bellisario.psu.edu/graduate/graduate-studies-how-to-apply)12.15
-* 爱荷华 [爱荷华](https://grad.admissions.uiowa.edu/academics/communication-studies-ma-or-phd)1.1可多灵国
+* 爱荷华1.10  [简介](https://grad.admissions.uiowa.edu/academics/mass-communication-phd) [数据](https://www.grad.uiowa.edu/graduate-program-data/19M/Mass%20Communications-Ph.D.)
 * 俄勒冈大学[简介](https://journalism.uoregon.edu/admissions/graduate)1.1 全额资助，写作4.0
 * 加州大学戴维斯分校[简介](https://communication.ucdavis.edu/graduate/program/doctoral-program/grad-phd-apply)1.5
 * [纽约州立布法罗]()[简介](http://www.buffalo.edu/cas/communication/graduate/master-program/ma-admissions.html)1.5
