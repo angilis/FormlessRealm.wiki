@@ -16,6 +16,7 @@ Welcome to the angilis wiki!
 * [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)3.1截止
 * [乔治亚大学](https://grady.uga.edu/apply/)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
 * [柏林自由大学](https://www.vu.nl/en/research/taking-phd/application-admission-and-funding/admission-and-funding/china-scholarship-council.aspx)
+* [麦克马斯特](https://csmm.humanities.mcmaster.ca/graduate-programs/phd-program-in-communication-new-media-and-cultural-studies/)1.15
 
 
 
