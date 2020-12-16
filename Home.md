@@ -15,6 +15,7 @@ Welcome to the angilis wiki!
 * [波士顿大学][简介](https://www.bu.edu/com/admissions/graduate/apply/)可多灵国，12月15日开始，2.1日结束。结束前10天gre,20天托福可考。
 * [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)3.1截止
 * [乔治亚大学](https://grady.uga.edu/apply/)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
+* [柏林自由大学](https://www.vu.nl/en/research/taking-phd/application-admission-and-funding/admission-and-funding/china-scholarship-council.aspx)
 
 
 
