@@ -17,6 +17,7 @@ Welcome to the angilis wiki!
 * [乔治亚大学](https://grady.uga.edu/apply/)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
 * [柏林自由大学](https://www.vu.nl/en/research/taking-phd/application-admission-and-funding/admission-and-funding/china-scholarship-council.aspx)
 * [麦克马斯特](https://csmm.humanities.mcmaster.ca/graduate-programs/phd-program-in-communication-new-media-and-cultural-studies/)1.15
+* [麦吉尔](https://www.mcgill.ca/gradapplicants/how-apply/submit-your-application)1.15
 
 
 
