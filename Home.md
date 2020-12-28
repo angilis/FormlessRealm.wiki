@@ -17,8 +17,8 @@ Welcome to the angilis wiki!
 * [乔治亚大学](https://gradapply.uga.edu/apply/ref)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
 * [亚利桑那](https://apply.grad.arizona.edu/applicants/personal_info)
 * [柏林自由大学](https://www.vu.nl/en/research/taking-phd/application-admission-and-funding/admission-and-funding/china-scholarship-council.aspx)
-* [麦克马斯特](https://csmm.humanities.mcmaster.ca/graduate-programs/phd-program-in-communication-new-media-and-cultural-studies/)1.15
-* [麦吉尔](https://www.mcgill.ca/gradapplicants/how-apply/submit-your-application)1.15
+* [麦克马斯特](https://csmm.humanities.mcmaster.ca/graduate-programs/phd-program-in-communication-new-media-and-cultural-studies/)1.15 [入口](https://applicants.mcmaster.ca/psp/prepprd/EMPLOYEE/PSFT_LS/c/MCM_OLA_MENU.MCM_OLA_WEB_APP1.GBL?)
+* [麦吉尔](https://www.mcgill.ca/gradapplicants/how-apply/submit-your-application)1.15[入口](https://nimbus.mcgill.ca/uApply/dashboard/applicant)
 * [日本大学](https://www.waseda.jp/fire/gsiccs/en/applicants/doctoral/)
 
 
