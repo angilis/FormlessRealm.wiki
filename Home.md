@@ -4,17 +4,20 @@ Welcome to the angilis wiki!
 [全国传播协会](https://www.natcom.org/)
 
 学校
+* [宾大]()
 * [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)  [简介1](https://commarts.wisc.edu/graduate/applying/) [简介2](https://journalism.wisc.edu/admissions/graduate-admissions/)12.15
 * [宾州州立帕克](https://secure.gradsch.psu.edu/app/gradapp/apptype/app.cfm)12.15[简介](https://www.bellisario.psu.edu/graduate/graduate-studies-how-to-apply)
-* [爱荷华](https://myui.uiowa.edu/my-ui/home.page)1.10  [简介](https://grad.admissions.uiowa.edu/academics/mass-communication-phd) [数据](https://www.grad.uiowa.edu/graduate-program-data/19M/Mass%20Communications-Ph.D.)
 * [俄勒冈大学](https://gradweb.uoregon.edu/online_app/application/guidelines1.asp)[简介](https://journalism.uoregon.edu/admissions/graduate)1.1 全额资助，写作4.0
+* [乔治亚大学](https://gradapply.uga.edu/apply/ref)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
+* [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)1.5截止
+* [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)[简介](https://gradschool.umd.edu/artshumanities/comm)1.8
+* [爱荷华](https://myui.uiowa.edu/my-ui/home.page)1.10  [简介](https://grad.admissions.uiowa.edu/academics/mass-communication-phd) [数据](https://www.grad.uiowa.edu/graduate-program-data/19M/Mass%20Communications-Ph.D.)
+* [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)1.15
+* [伦敦政经lse]()1.15[入口](https://evision.lse.ac.uk/urd/sits.urd/run/SIW_lgn)
+* [波士顿大学](https://bu-com.liaisoncas.com/applicant-ux/#/dashboard)[简介](https://www.bu.edu/com/admissions/graduate/apply/)可多灵国，12月15日开始，2.1日结束。结束前10天gre,20天托福可考。
+-------------------------------------------
 * 加州大学戴维斯分校[简介](https://communication.ucdavis.edu/graduate/program/doctoral-program/grad-phd-apply)1.5
 * [纽约州立布法罗]()[简介](http://www.buffalo.edu/cas/communication/graduate/master-program/ma-admissions.html)1.5
-* [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)[简介](https://gradschool.umd.edu/artshumanities/comm)1.8
-* [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)1.15
-* [波士顿大学](https://bu-com.liaisoncas.com/applicant-ux/#/dashboard)[简介](https://www.bu.edu/com/admissions/graduate/apply/)可多灵国，12月15日开始，2.1日结束。结束前10天gre,20天托福可考。
-* [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)3.1截止
-* [乔治亚大学](https://gradapply.uga.edu/apply/ref)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
 * [亚利桑那](https://apply.grad.arizona.edu/applicants/personal_info)
 * [柏林自由大学](https://www.vu.nl/en/research/taking-phd/application-admission-and-funding/admission-and-funding/china-scholarship-council.aspx)
 * [麦克马斯特](https://csmm.humanities.mcmaster.ca/graduate-programs/phd-program-in-communication-new-media-and-cultural-studies/)1.15 [入口](https://applicants.mcmaster.ca/psp/prepprd/EMPLOYEE/PSFT_LS/c/MCM_OLA_MENU.MCM_OLA_WEB_APP1.GBL?)
