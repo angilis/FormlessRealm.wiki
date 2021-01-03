@@ -11,7 +11,7 @@ Welcome to the angilis wiki!
 * [乔治亚大学](https://gradapply.uga.edu/apply/ref)1.1截止[介绍](https://grady.uga.edu/academics/ph-d-degree-program/)
 * [肯塔基大学](https://app.applyyourself.com/AYApplicantLogin/fl_ApplicantConnectLogin.asp?id=ukgrad) [简介](https://ci.uky.edu/grad/graduate-certificates)1.5截止
 * [马里兰帕克](https://terpengage.force.com/community/CustomLoginPage)[简介](https://gradschool.umd.edu/artshumanities/comm)1.8
-* [爱荷华](https://myui.uiowa.edu/my-ui/home.page)1.10  [简介](https://grad.admissions.uiowa.edu/academics/mass-communication-phd) [数据](https://www.grad.uiowa.edu/graduate-program-data/19M/Mass%20Communications-Ph.D.)
+* [爱荷华](https://myui.uiowa.edu/my-ui/home.page)1.10  [新闻与大众传播]（https://clas.uiowa.edu/sjmc/people/faculty）[传播系](https://grad.admissions.uiowa.edu/academics/mass-communication-phd) [数据](https://www.grad.uiowa.edu/graduate-program-data/19M/Mass%20Communications-Ph.D.)
 * [伊利诺伊芝加哥](https://applygrad.uic.edu/account/login?r=) [简介](https://comm.uic.edu/academics/graduate-studies/prospective-students/application-requirement-and-process/)1.15
 * [伦敦政经lse]()1.15[入口](https://evision.lse.ac.uk/urd/sits.urd/run/SIW_lgn)
 * [波士顿大学](https://bu-com.liaisoncas.com/applicant-ux/#/dashboard)[简介](https://www.bu.edu/com/admissions/graduate/apply/)可多灵国，12月15日开始，2.1日结束。结束前10天gre,20天托福可考。
