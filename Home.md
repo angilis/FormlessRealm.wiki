@@ -158,7 +158,7 @@ Welcome to the angilis wiki!
 
 *  [中国环球电视网 CGTN](https://www.youtube.com/watch?v=nUmJQl_EfsE)    [Sky News - Live](https://www.youtube.com/watch?v=XOacA3RYrXk)    [ABC News Live](https://www.youtube.com/watch?v=sSTH5sBWcVQ)   
 
-  
+* 杂志 [杂志大全 杂志实验室](https://magazinelib.com/)  
 
 专业媒体
 
