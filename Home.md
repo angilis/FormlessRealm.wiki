@@ -3,6 +3,12 @@ Welcome to the angilis wiki!
 
 [全国传播协会](https://www.natcom.org/)
 
+中观
+* [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
+
+
+
+
 学校
 * [宾大]()
 * [威斯康辛麦迪逊](https://apply.grad.wisc.edu/Account/Login?)  [简介1](https://commarts.wisc.edu/graduate/applying/) [简介2](https://journalism.wisc.edu/admissions/graduate-admissions/)12.15
