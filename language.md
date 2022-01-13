@@ -1,7 +1,7 @@
 1Media History and Culture
 2Spring 2022
 3Synchronous Online Lectures
-4Professor: Travis Vogan, PhD
+4Professor
 5Drop-In Hours: Tuesdays and Thursdays: 10:30am-12:00pm (on Zoom)
 6This course surveys the historical and cultural development of media in the United States and globally from the printing press to the digital age.
 7It explores what media are, how they have changed, the many factors that inform these shifts, and the immense cultural and political impacts they have on the world and how we understand it.
