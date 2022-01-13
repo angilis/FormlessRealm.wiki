@@ -18,7 +18,7 @@
         * [安身](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [立命](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [齐物](https://github.com/angilis/FormlessRealm/wiki/漫画)
-        * [同人](https://github.com/angilis/FormlessRealm/wiki/漫画)
+        * [同人](https://github.com/angilis/FormlessRealm/wiki/language)
         * [具现](https://github.com/angilis/FormlessRealm/wiki/漫画)
     * [安人](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * 中观部
