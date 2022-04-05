@@ -83,9 +83,20 @@ Welcome to the angilis wiki!
 
 * 美国新闻电视  [CNN国际](https://ustvgo.tv/cnn-live-streaming-free/ )    [Fox News](https://ustvgo.tv/fox-news-live-streaming-free/ )    [FOX](https://video.foxnews.com/v/5614615980001?%2523sp=watch-live#sp=watch-live )    [MSNBC](https://ustvgo.tv/msnbc-live-streaming-free/ )  非直播   [Fox](https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA )
 
-* 美国新闻报刊  [the atlantic](https://www.theatlantic.com/)  [经济学人]()  [dailycaller](https://dailycaller.com/)
+* 新闻 
 
-* 美国观点
+[The New York Times](https://www.nytimes.com/) 
+[The Washington Post](https://www.washingtonpost.com) 
+[Los Angeles Times](https://www.latimes.com) 
+[New York Post](https://nypost.com/)
+[the atlantic](https://www.theatlantic.com/) 
+[The Economist](https://www.economist.com/) [经济学人]()  [dailycaller](https://dailycaller.com/)
+[Al Jazeera](https://www.aljazeera.com/)  
+[The Moscow Times](https://www.themoscowtimes.com/)
+[China Daily](https://www.chinadaily.com.cn/)
+[Global Times](https://www.globaltimes.cn/)
+
+* 观点
 
 * [纽约时报评论版](https://www.nytimes.com/section/opinion)  [纽时中文网](https://cn.nytimes.com/) [Paul Krugman](https://www.nytimes.com/column/paul-krugman)   [Thomas L. Friedman](https://www.nytimes.com/column/thomas-l-friedman)   []()   []() 
 
