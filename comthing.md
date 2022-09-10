@@ -13,52 +13,34 @@
 ** 谷歌翻译api 未搞定
 ------------------
 ```
+# 提取所有页面的链接地址和对应标题。为进一步收集所有正文内容做准备
 import requests
-
 from bs4 import BeautifulSoup
-
-root_url="https://www.xbiquge.so/book/2661/" #http://www.89wxw.com/read/618/   原来的打不开了
-
+root_url="https://www.xbiquge.so/book/2661/" #这是小说的首页，所以叫root_url，包含所有章节链接和标题信息。但不包含单一章节的正文。  http://www.89wxw.com/read/618/   原来的打不开了
 kv={'user-agent':'Mozilla/5.0'}
-
-data=[]
-
+data=[] #data初始为空集，后面可以用append添加内容
+novel=[]
 r=requests.get(root_url,headers=kv) # headers 不是head
-
-import chardet
-
-encoding = chardet.detect(r.content)['encoding'] #r.encoding="gbr" #gbk要加引号
-
 html=r.text
-
 soup=BeautifulSoup(html, 'lxml')
-
-for dd in soup.find_all("dd"):
-
+for dd in soup.find_all("dd"):  #for 循环，遍历所有dd下的a，a项目是一个词典，包含link的后半段和标题
     link=dd.find("a")
-
     if not link:
-
         continue
-
-    data.append(("https://www.xbiquge.so%s"%link["href"],link.get_text()))
-
+    data.append(("https://www.xbiquge.so/book/2661/%s"%link["href"],link.get_text())) # 构成总目录，包括0网址和1标题。a本身只包含后半段地址,href属性中，前半段都是统一的xbique.so，所以只要添加即可。用到append命令
+# print(data)
 for i in data:
-
-    title=i[1]
-
-    url=i[0]
-
-    rr=requests.get(url)
-
+    title=i[1] #每一章单独的title
+    url=i[0]  #每一章单独的url,不是root_url
+    rr=requests.get(url) #根据每一章的url得到其单独的页面
     rr.encoding=rr.apparent_encoding
-
-    soupp=BeautifulSoup(rr.text,"lxml")
-
-    content=soupp.find("div",id="content").get_text()
-
+    # rr.encoding=chardet.detect(rr.content)['encoding']
+    soupp=BeautifulSoup(rr.text,'lxml') # 根据上述每章单独的页面做一碗汤
+    # texts=soupp.find("div",id="content") 
+    content=soupp.find("div",id="content").get_text() # 在汤中找到存放正文的位置
+    # content = texts.text.strip().split('\xa0'*4)
+    novel.append(content)
     with open("C://work/novel/%s.txt"%title,"w") as f:
-
         f.write(content)
 ```
 
