@@ -42,6 +42,21 @@ for i in data:
     novel.append(content)
     with open("C://work/novel/%s.txt"%title,"w") as f:
         f.write(content)
+
+# 测试单独的一章能不能被提取出来
+novel=[]
+url= "https://www.xbiquge.so/book/2661/39818088.html"
+rr=requests.get(url)
+rr.encoding=rr.apparent_encoding
+    # rr.encoding=chardet.detect(rr.content)['encoding']
+soupp=BeautifulSoup(rr.text,'lxml') # 根据上述每章单独的页面做一碗汤
+    # texts=soupp.find("div",id="content") 
+content=soupp.find("div",id="content").get_text() # 在汤中找到存放正文的位置
+    # content = texts.text.strip().split('\xa0'*4)
+novel.append(content)
+print(novel)[:1000]
+
+
 ```
 
 
