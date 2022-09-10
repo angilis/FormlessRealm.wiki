@@ -17,16 +17,29 @@
 # 这一版解决了乱码问题  https://cloud.tencent.com/developer/article/1015619
 # 并且能够找到合适的url
 import requests
+
 from bs4 import BeautifulSoup
+
 root_url="https://www.xbiquge.so/book/2661/1472750.html" #http://www.89wxw.com/read/618/   原来的打不开了
+
 kv={'user-agent':'Mozilla/5.0'}
+
 data=[]
+
 r=requests.get(root_url,headers=kv) # headers 不是head
+
 import chardet
+
 encoding = chardet.detect(r.content)['encoding'] #r.encoding="gbr" #gbk要加引号
+
 html=r.text
+
 # soup=BeautifulSoup(html,"html.parser")
+
 bf = BeautifulSoup(html, 'lxml')
+
 texts = bf.find('div', id='content')
+
 content = texts.text.strip().split('\xa0'*4)
+
 print(content)
