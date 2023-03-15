@@ -52,7 +52,7 @@ https://www.dpm.org.cn/collection/paint/228140.html
 免费文献资源
 
 * 图书评价[谷歌学术](https://scholar.google.com/)   [goodreads](https://www.goodreads.com/)
-
+* 资源下载[奈斯搜索](https://www.niceso.fun/)
 * 图书下载 [网盘资源搜索ujuji](http://hao.ujuji.com/#/)
 * 图书下载 https://libgen.lc/
 * 论文评价[谷歌学术](https://scholar.google.com/)
