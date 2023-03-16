@@ -60,7 +60,10 @@ https://www.dpm.org.cn/collection/paint/228140.html
 
 - [Open Access Library (OALib)](https://www.oalib.com/)
 - [Sci-Hub](https://scihub.wikicn.top/)
-- 
+- 音乐网站
+* [采样](https://samplette.io/79141755)
+* [生成](https://stevenwaterman.uk/musetree/)
+* [歌词](https://lyricstudio.net/?gclid=CjwKCAjw_MqgBhAGEiwAnYOAegx9KGhjpXm8HlyOx8r1YA_TDnWs1TZvyPgNrSFhqaXGwlmKfbRV6BoCqWcQAvD_BwE)
 
 [英语写作](http://www.netspeak.org/)
 
