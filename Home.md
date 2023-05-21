@@ -1,6 +1,11 @@
 Welcome to the FormlessRealm wiki!
 Welcome to the angilis wiki!
 
+数字生存
+
+* [数字生活指南](https://nav.guidebook.top/?mc_cid=3a1c5a68f5&mc_eid=37173ab5a1)
+
+
 The Shu River
 https://asia.si.edu/object/F1916.539/
 Links to an external site.
