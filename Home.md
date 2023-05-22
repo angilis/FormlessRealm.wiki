@@ -5,6 +5,8 @@ Welcome to the angilis wiki!
 
 * [数字生活指南](https://nav.guidebook.top/?mc_cid=3a1c5a68f5&mc_eid=37173ab5a1)
 
+数字省钱
+* [奈飞小铺](https://www.ihezu.cc/?sid=fSaqZq)
 
 The Shu River
 https://asia.si.edu/object/F1916.539/
