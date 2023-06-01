@@ -17,7 +17,9 @@ Welcome to the angilis wiki!
 * [rewordify](https://rewordify.com/) 文本仓库：允许手动将英文文本粘贴并保存为独立网页；难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
 * [visualthesaurus](https://www.visualthesaurus.com/)  [vocabgrabber](https://www.visualthesaurus.com/vocabgrabber/) 难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
 * [difficult-word-finder](https://datayze.com/difficult-word-finder) 难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
-* 背诵prompt: 我的英语水平是XXX,请根据我的阅读水平，用（Chinadaily风格；The economist风格）以下英文单词撰写一则100字词的故事。XXX  在文中把刚刚我让你用到的英文单词后面加上中文，参考Almond(杏仁),并且撰写完后将全文翻译为中文。
+* 背诵prompt: 我的英语水平是XXX,请根据我的阅读水平，用（Chinadaily风格；The economist风格）以下英文单词撰写一则100字词的故事。XXX  在文中把刚刚我让你用到的英文单词后面加上中文，参考Almond(杏仁),并且撰写完后将全文翻译为中文。     我是一名中国大学生，请帮我从以上英文段落中找出10个比较难的单词，并给我解释；请帮我从上面的英文段落中挑选出来10个长哟个的表达方式或句型
+如何用英文表达XXX,请列举出5种不同的表达方式
+
 
 文献速读
 
