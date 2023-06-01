@@ -8,6 +8,17 @@ Welcome to the angilis wiki!
 数字省钱
 * [奈飞小铺](https://www.ihezu.cc/?sid=fSaqZq)
 
+英语提升
+* [单词发现者](https://chrome.google.com/webstore/detail/word-discoverer-expand-yo/noncaeikjgpbdeoocblijjgegnobogib/related)chrome插件，可自动分析打开的网页并高亮罕见词。
+* [relingo](https://chrome.google.com/webstore/detail/relingo-master-words-from/dpphkcfmnbkdpmgneljgdhfnccnhmfig/related?hl=zh-CN)chrome插件，可自动分析打开的网页并高亮罕见词。不如单词发现者发现得全面，会遗漏一些生僻词。 优点：可自动在英文词旁添加中文注释。
+* 
+* [rewordify](https://rewordify.com/) 文本仓库：允许手动将英文文本粘贴并保存为独立网页；难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
+* [visualthesaurus](https://www.visualthesaurus.com/)  [vocabgrabber](https://www.visualthesaurus.com/vocabgrabber/) 难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
+* [difficult-word-finder](https://datayze.com/difficult-word-finder) 难词发现：可以发现所粘贴的文本中的难词，并在网页中高亮显示
+
+文献速读
+*[chatpdf](https://www.chatpdf.com/)
+
 The Shu River
 https://asia.si.edu/object/F1916.539/
 Links to an external site.
