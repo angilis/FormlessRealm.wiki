@@ -2,7 +2,7 @@
 
 * 内圣部
     * [修身](https://github.com/angilis/FormlessRealm/wiki/修身)
-        * [端装](https://github.com/angilis/FormlessRealm/wiki/漫画)
+        * [端装](https://github.com/angilis/FormlessRealm/wiki/端装)
         * [悦色](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [和颜](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [完形](https://github.com/angilis/FormlessRealm/wiki/漫画)
