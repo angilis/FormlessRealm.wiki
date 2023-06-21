@@ -5,7 +5,7 @@
         * [端装](https://github.com/angilis/FormlessRealm/wiki/端装)
         * [悦色](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [和颜](https://github.com/angilis/FormlessRealm/wiki/漫画)
-        * [完形](https://github.com/angilis/FormlessRealm/wiki/漫画)
+        * [完形](https://github.com/angilis/FormlessRealm/wiki/完形)
         * [益生](https://github.com/angilis/FormlessRealm/wiki/漫画)
     * [养心](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [极意](https://github.com/angilis/FormlessRealm/wiki/漫画)
