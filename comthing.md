@@ -1,3 +1,28 @@
+AI助手
+- ChatGPT
+
+AI制图
+- Midjourney
+
+编曲
+- FLStudio
+
+视听处理
+- PS
+- Audition
+- Premier
+
+3D建模(打印)
+- Blender
+
+编程
+- R & RStudio
+- - topic modeling
+- - meta-analysis
+- Python & 
+- - web crawler
+
+
 阅读-阅读&翻译
 * 网页阅读+ 全文双语对照翻译[ImTranslator](https://imtranslator.net/)
 * 网页阅读+ 全文翻译
