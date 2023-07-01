@@ -15,7 +15,7 @@
         * [天裁](https://github.com/angilis/FormlessRealm/wiki/天裁)
 * 外王部
     * [利己](https://github.com/angilis/FormlessRealm/wiki/漫画)
-        * [安身](https://github.com/angilis/FormlessRealm/wiki/漫画)
+        * [安身](https://github.com/angilis/FormlessRealm/wiki/安身)
         * [立命](https://github.com/angilis/FormlessRealm/wiki/漫画)
         * [齐物](https://github.com/angilis/FormlessRealm/wiki/comthing)
         * [同人](https://github.com/angilis/FormlessRealm/wiki/language)
