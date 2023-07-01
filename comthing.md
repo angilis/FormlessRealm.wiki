@@ -22,6 +22,16 @@ AI制图
 - Python & 
 - - web crawler
 
+个人网站
+
+参考
+* [Justin Ward](https://www.justinwardmusic.com/)
+* [ANDREW HUANG](https://andrewhuang.com/)
+* [Janie Bay](https://janiebay.com/)
+* [Clint Smith](https://www.clintsmithiii.com/)
+* [Mitchell S. Jackson](https://www.mitchellsjackson.com/)
+* [About - Ta-Nehisi Coates](https://ta-nehisicoates.com/about/)
+* [Alexis Okeowo](https://www.alexisokeowo.com/)
 
 阅读-阅读&翻译
 * 网页阅读+ 全文双语对照翻译[ImTranslator](https://imtranslator.net/)
