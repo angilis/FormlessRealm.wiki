@@ -25,13 +25,22 @@ AI制图
 个人网站
 
 参考
+
+音乐人
 * [Justin Ward](https://www.justinwardmusic.com/)
 * [ANDREW HUANG](https://andrewhuang.com/)
 * [Janie Bay](https://janiebay.com/)
+* [Cardi B Offical Website](https://www.cardibofficial.com/)
 * [Clint Smith](https://www.clintsmithiii.com/)
+
+作家
 * [Mitchell S. Jackson](https://www.mitchellsjackson.com/)
 * [About - Ta-Nehisi Coates](https://ta-nehisicoates.com/about/)
 * [Alexis Okeowo](https://www.alexisokeowo.com/)
+* [Ibram X. Kendi](https://www.ibramxkendi.com/)
+* [Mark Dawson: Author of the John Milton series.](https://markjdawson.com/)
+* [rupi kaur](https://rupikaur.com/)
+* [IT'S NEON YANG](https://neonyang.com/)
 
 阅读-阅读&翻译
 * 网页阅读+ 全文双语对照翻译[ImTranslator](https://imtranslator.net/)
