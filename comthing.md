@@ -6,6 +6,7 @@ AI制图
 
 编曲
 - FLStudio
+- [AI-powered audio to midi converter | AI-MIDI](https://ai-midi.com/)
 
 视听处理
 - PS
