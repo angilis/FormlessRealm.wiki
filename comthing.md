@@ -6,7 +6,9 @@ AI制图
 
 编曲
 - FLStudio
-- [AI-powered audio to midi converter | AI-MIDI](https://ai-midi.com/)
+- BPM detect [Account Settings | Samplab](https://samplab.com/account/settings)
+- MP3→MIDI [AI-powered audio to midi converter | AI-MIDI](https://ai-midi.com/)
+- 人声→MIDI [Basic Pitch: An open source MIDI converter from Spotify - Demo](https://basicpitch.spotify.com/)
 
 视听处理
 - PS
