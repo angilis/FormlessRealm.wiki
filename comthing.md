@@ -31,6 +31,9 @@ AI制图
 个人网站
 网站设计[Website Builder — Create a Website in Minutes — Squarespace](https://www.squarespace.com/)
 
+LLM
+- [FT对LLM的说明](https://baoyu.io/pages/ft/generative-ai?continueFlag=0598ea1b59b28e28492e27f27d20bd62)
+
 参考
 
 音乐人
