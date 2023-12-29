@@ -27,6 +27,7 @@ AI制图
 - - topic modeling
 - - meta-analysis
 - Python & 
+  * Python 库 [Archived: Python Extension Packages for Windows - Christoph Gohlke](https://www.lfd.uci.edu/~gohlke/pythonlibs/#dlib)
 - - web crawler
 
 个人网站
