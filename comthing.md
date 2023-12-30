@@ -5,6 +5,7 @@ AI制图
 - Midjourney
 
 编曲
+- 去除vocal 人声 [The Ultimate Vocal Remover Application](https://ultimatevocalremover.com/)
 - FLStudio
 - BPM detect [Account Settings | Samplab](https://samplab.com/account/settings)
 - MP3→MIDI [AI-powered audio to midi converter | AI-MIDI](https://ai-midi.com/)
