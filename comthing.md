@@ -30,6 +30,30 @@ AI制图
 - Python & 
   * Python 库 [Archived: Python Extension Packages for Windows - Christoph Gohlke](https://www.lfd.uci.edu/~gohlke/pythonlibs/#dlib)
 - - web crawler
+- - 机器学习 vggface 配合自己的数据集，使用tensorflow和keras.但要注意，目前这些环境与vggface还不兼容，所以需要修改vggface的一些py文件。主要包括C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras_vggface  下面的models.py和utils.py。其中
+model.py修改如下：
+from keras.layers import Flatten, Dense, Input, GlobalAveragePooling2D, \
+    GlobalMaxPooling2D, Activation, Conv2D, MaxPooling2D, BatchNormalization, \
+    AveragePooling2D, Reshape, Permute, multiply
+from keras_applications.imagenet_utils import _obtain_input_shape
+# from keras.utils import layer_utils
+from tensorflow.python.keras.utils import layer_utils #
+# from keras.utils.data_utils import get_file
+from keras.utils import get_file  #
+from keras import backend as K
+from keras_vggface import utils
+# from keras.engine.topology import get_source_inputs
+from keras.utils import get_source_inputs #
+import warnings
+from keras.models import Model
+from keras import layers
+
+utils修改如下：
+import numpy as np
+from keras import backend as K
+# from keras.utils.data_utils import get_file
+from keras.utils import get_file #
+
 
 个人网站
 网站设计[Website Builder — Create a Website in Minutes — Squarespace](https://www.squarespace.com/)
