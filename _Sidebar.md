@@ -7,7 +7,7 @@
         * [和颜](https://github.com/angilis/FormlessRealm/wiki/和颜)
         * [完形](https://github.com/angilis/FormlessRealm/wiki/完形)
         * [益生](https://github.com/angilis/FormlessRealm/wiki/益生)
-    * [养心](https://github.com/angilis/FormlessRealm/wiki/漫画)
+    * [养心](https://github.com/angilis/FormlessRealm/wiki/养心)
         * [极意](https://github.com/angilis/FormlessRealm/wiki/极意)
         * [圆觉](https://github.com/angilis/FormlessRealm/wiki/圆觉)
         * [云想](https://github.com/angilis/FormlessRealm/wiki/云想)
